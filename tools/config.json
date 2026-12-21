@@ -1,0 +1,33 @@
+{
+ "n": 3518,
+ "name": "ISO & Noise Print Planner",
+ "function": "plans printing high-ISO frames: megapixels needed, paper area, long-edge pixels and aspect ratio",
+ "palette": "#a78bfa",
+ "layout": "bench",
+ "port": 35180,
+ "defaults": [
+  30.0,
+  20.0,
+  300.0,
+  5.0
+ ],
+ "result": [
+  8.37,
+  0.3,
+  3543.31,
+  1.5
+ ],
+ "inputs": [
+  "Print width (cm)",
+  "Print height (cm)",
+  "Resolution (DPI)",
+  "Copies"
+ ],
+ "outputs": [
+  "Megapixels needed",
+  "Paper area, all copies (m2)",
+  "Long-edge pixels",
+  "Aspect ratio (w/h)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"34\" cy=\"34\" r=\"7\" fill=\"#a78bfa\"/><circle cx=\"66\" cy=\"26\" r=\"5\" fill=\"#a78bfa\" opacity=\".6\"/><circle cx=\"92\" cy=\"44\" r=\"8\" fill=\"#a78bfa\" opacity=\".8\"/><circle cx=\"44\" cy=\"66\" r=\"6\" fill=\"#a78bfa\" opacity=\".7\"/><circle cx=\"78\" cy=\"80\" r=\"7\" fill=\"#a78bfa\"/><circle cx=\"28\" cy=\"94\" r=\"5\" fill=\"#a78bfa\" opacity=\".5\"/><circle cx=\"98\" cy=\"98\" r=\"4\" fill=\"#a78bfa\" opacity=\".6\"/></svg>"
+}
